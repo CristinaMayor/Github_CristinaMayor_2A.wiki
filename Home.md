@@ -7,7 +7,7 @@ Entonces este es tu sitio para averiguarlo ^_^
 
 La siguiente información fue obtenida por experiencia y relatos sobre la personalidad de los individuos de cada casa.
 
-[Conoce las casas de Hogwarts](https://github.com/CristinaMayor/Github_CristinaMayor_2A/wiki/Hogwarts-Houses)
+[Conoce las casas de Hogwarts](https://github.com/CristinaMayor/Github_CristinaMayor_2A.wiki.git)
 
 ![](https://www.cinepremiere.com.mx/wp-content/uploads/2020/03/hogwarts_is_here-1024x559.jpg)
 
