@@ -9,6 +9,6 @@ La siguiente información fue obtenida por experiencia y relatos sobre la person
 
 [Conoce las casas de Hogwarts](https://github.com/CristinaMayor/Github_CristinaMayor_2A/wiki/Hogwarts-Houses)
 
+![](https://www.cinepremiere.com.mx/wp-content/uploads/2020/03/hogwarts_is_here-1024x559.jpg)
 
-
-
+![](https://i.pinimg.com/564x/4b/b4/a4/4bb4a4f82d505c14713a9272ed8c1291.jpg)
